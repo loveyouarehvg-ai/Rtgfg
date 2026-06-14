@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>รายละเอียดซอง</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Kanit', sans-serif; background-color: #fff; }
+        .divider { border-bottom: 1px solid #f0f0f0; margin: 15px 0; }
+    </style>
+</head>
+<body class="bg-white">
+    <div class="max-w-md mx-auto px-5 py-4">
+        <div class="flex justify-center mt-6">
+            <img src="/static/envelope.png" style="width: 180px; height: auto;">
+        </div>
+
+        <div class="mt-8 space-y-3 text-[14px]">
+            <div class="flex justify-between text-[#333]">
+                <span class="text-[#888]">จำนวนเงินที่ได้รับ</span>
+                <span>฿ {{ money }}.00</span>
+            </div>
+            <div class="flex justify-between text-[#333]">
+                <span class="text-[#888]">เปิดรับซองแล้ว</span>
+                <span>1/1 คน</span>
+            </div>
+            <div class="flex justify-between text-[#333]">
+                <span class="text-[#888]">ข้อความถึงผู้รับ</span>
+                <span>-</span>
+            </div>
+            <div class="flex justify-between text-[#333]">
+                <span class="text-[#888]">วันที่ของหมดอายุ</span>
+                <span>วันศุกร์ 21 พฤษภาคม 2569</span>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <h2 class="text-[15px] font-medium text-[#333] mb-4">รับซอฃสำเร็จ</h2>
+
+        <div class="flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <img src="/static/profile.png" class="w-12 h-12 rounded-full shadow-sm">
+                <div>
+                    <p class="text-[15px] font-medium text-[#333]">เกิดข้อผิดพลาด ***</p>
+                    <p class="text-[13px] text-[#aaa]">{{ phone[:3] }}-xxx-{{ phone[-4:] }}</p>
+                    <p class="text-[12px] text-[#ccc]">{{ date }}</p>
+                </div>
+            </div>
+            <div class="text-right">
+                <p class="text-[15px] font-medium text-[#333]">฿ {{ money }}.00</p>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <p class="text-center text-[11px] text-[#ddd] mt-4">เลขที่อ้างอิงซอง: 752260728212341149</p>
+
+        <div class="mt-10">
+            <button class="w-full bg-[#ff8100] text-white py-3.5 rounded-full text-[16px] font-medium shadow-md">ไปที่แอปทรูมันนี่</button>
+        </div>
+    </div>
+</body>
+</html>

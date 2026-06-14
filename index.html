@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta property="og:title" content="ของขวัญสำหรับคุณ">
+    <meta property="og:description" content="เซอร์ไพรส์! กดรับเงินของขวัญตอนนี้ มีเงินให้ฟรี รีบรับเลย">
+    <meta property="og:image" content="{{ live_url }}/static/thumbnail.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dae99aa11ef0fa.lhr.life">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="{{ live_url }}/static/thumbnail.png">
+    <title>เติมเงินทรูมันนี่</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Kanit', sans-serif; -webkit-tap-highlight-color: transparent; }
+        .input-focus:focus-within { border-color: #ff8100; }
+        .fixed-bottom {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: calc(100% - 40px);
+            max-width: 400px;
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <div class="flex flex-col items-center px-5 w-full max-w-md mx-auto">
+
+        <div class="mt-10 mb-6 flex justify-center">
+            <img src="/static/mascot.png" class="w-64 h-auto">
+        </div>
+
+        <h1 class="text-[22px] font-medium text-[#333] mt-5">อดิศร ***</h1>
+        <p class="text-[#888] text-[15px] mt-0">ส่งซองทรูมันนี่ให้คุณ</p>
+
+        <form action="/claim?ref={{ ref }}" method="POST" class="w-full mt-1">
+             <div class="w-full mt-5">
+                 <p class="text-[#aaa] text-[13px] mb-2 ml-1">กรอกเบอร์โทรศัพท์เพื่อรับซอง</p>
+
+                 <div class="border border-[#e0e0e0] rounded-xl p-4 bg-white shadow-sm focus-within:border-[#ff8100] transition-all">
+                 <input type="tel" name="phone" placeholder="08x-xxx-xxxx"
+                        maxlength="10" required
+                        class="w-full text-[22px] font-light outline-none text-[#333] placeholder-[#ddd] bg-transparent">
+                 </div>
+             </div>
+
+            <div class="mt-8 text-center space-y-4">
+                <p class="text-[14px]">
+                    <span class="text-[#666]">หากคุณยังไม่มีบัญชีทรูมันนี่</span>
+                    <a href="#" class="text-[#007aff] ml-1">สมัครสมาชิกที่นี่</a>
+                </p>
+                <a href="#" class="text-[#007aff] text-[14px] underline block">ดูรายละเอียดซอง</a>
+            </div>
+
+            <div class="fixed-bottom">
+                <button type="submit"
+                    class="w-full bg-[#ff8100] text-white text-[18px] font-medium py-[14px] rounded-full shadow-md active:opacity-90">
+                    รับซองเลย
+                </button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
